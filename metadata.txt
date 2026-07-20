@@ -1,0 +1,18 @@
+[general]
+name=Cadastre ZIP Editor
+description=Professional tool for editing cadastral ZIP packages and exporting validated GML
+version=1.2.0
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+author=Geo-SEE Institute - Bashkim IDRIZI
+email=info.geosee@gmail.com
+category=Vector
+icon=icon.png
+
+about=Professional tool for editing cadastral parcels and buildings within ZIP-based cadastral systems. Includes validation, topology control, external import, persistent sessions, feedback support, vertex/segment reporting, automatic shared-intersection vertex repair and standardized export.
+
+homepage=https://github.com/bidrizi74/-cadastre-zip-editor-V-1-2
+repository=https://github.com/bidrizi74/-cadastre-zip-editor-V-1-2
+tracker=https://github.com/bidrizi74/-cadastre-zip-editor-V-1-2/issues
+
+tags=cadastre,geodesy,surveying,mapping,parcel,building,house,gis,topology,zip,gml,NorthMacedonia

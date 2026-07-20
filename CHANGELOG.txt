@@ -1,0 +1,14 @@
+Version 1.2.0
+- Added automatic topology repair with segment noding and snapping.
+- Added optional creation of missing shared vertices during validation.
+- Added segment-length labels with metre unit (m).
+- Improved parcel and building validation, import, reporting and export workflows.
+- Compatible with QGIS 3.28–3.99.
+
+Version 1.1.0
+- Added persistent sessions, external import and validation tools.
+- Added vertex and segment reporting, automatic numbering and feedback support.
+- Improved GML/ZIP export and elab.xml generation.
+
+Version 1.0.0
+- Initial public release for editing cadastral parcels and buildings in ZIP/GML packages.
